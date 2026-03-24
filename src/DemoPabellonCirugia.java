@@ -58,7 +58,7 @@ public class DemoPabellonCirugia {
         // git status
         // git add . aqui qued .
         // git commit -m "primer comentario "
-        // git branch
+        // git branchs
         // git branch -m main
         // git remote add origin
         // git remote -v
